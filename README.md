@@ -1,0 +1,28 @@
+﻿# LabEx Python and Bash Assignment
+
+This repository records work from the LabEx Python and Bash assignment. Each documented lab folder contains notes and screenshots.
+
+## Assignment scope
+
+| Track | Assigned catalog pages |
+| --- | --- |
+| [Python Free Labs](https://labex.io/free-labs/python) | 15–17 |
+| [Shell Free Labs (Bash)](https://labex.io/free-labs/shell) | 6–8 |
+
+## Python labs documented
+
+| Lab | Evidence saved |
+| --- | --- |
+| [Python OOP Basics](python/python-oop-basics/README.md) | Completion captured |
+| [Python Reading and Writing Files](python/python-reading-and-writing-files/README.md) | Completion captured |
+| [Python Regular Expressions](python/python-regular-expressions/README.md) | Completion captured |
+| [Python Sets](python/python-sets/README.md) | Completion captured |
+| [Python Packaging](python/python-packaging/README.md) | Completion captured |
+| [Python String Formatting](python/python-string-formatting/README.md) | Completion captured |
+| [Python String Manipulation](python/python-string-manipulation/README.md) | Completion captured |
+| [Executing Shell Commands](python/executing-shell-commands/README.md) | Completion captured |
+| [File Operations with Shutil](python/file-operations-with-shutil/README.md) | Completion captured |
+
+## Repository contents
+
+This repository includes screenshots and verification notes for the nine Python labs listed above. Commands and script names in the lab notes refer to the LabEx workspace.
