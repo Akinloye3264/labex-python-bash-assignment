@@ -9,7 +9,7 @@ This repository records work from the LabEx Python and Bash assignment. Each doc
 | [Python Free Labs](https://labex.io/free-labs/python) | 15–17 |
 | [Shell Free Labs (Bash)](https://labex.io/free-labs/shell) | 6–8 |
 
-## Python labs documented
+## Python labs and challenges documented
 
 | Lab | Evidence saved |
 | --- | --- |
@@ -22,7 +22,11 @@ This repository records work from the LabEx Python and Bash assignment. Each doc
 | [Python String Manipulation](python/python-string-manipulation/README.md) | Completion captured |
 | [Executing Shell Commands](python/executing-shell-commands/README.md) | Completion captured |
 | [File Operations with Shutil](python/file-operations-with-shutil/README.md) | Completion captured |
+| [Network Requests Using Standard Library](python/network-requests-using-standard-library/README.md) | Completion captured |
+| [Parsing JSON Data](python/parsing-json-data/README.md) | Completion captured |
+| [Python vs Bash Basics](python/python-vs-bash-basics/README.md) | Completion captured |
+| [Automated Health Check Script](python/automated-health-check-script/README.md) | Challenge completion captured |
 
 ## Repository contents
 
-This repository includes screenshots and verification notes for the nine Python labs listed above. Commands and script names in the lab notes refer to the LabEx workspace.
+This repository includes screenshots and verification notes for the twelve Python labs and one challenge listed above. Commands and script names in the lab notes refer to the LabEx workspace.
