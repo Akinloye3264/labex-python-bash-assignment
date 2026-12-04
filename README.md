@@ -9,6 +9,10 @@ This repository records work from the LabEx Python and Bash assignment. Each doc
 | [Python Free Labs](https://labex.io/free-labs/python) | 15–17 |
 | [Shell Free Labs (Bash)](https://labex.io/free-labs/shell) | 6–8 |
 
+## Progress
+
+Python catalog page 15 is complete. Pages 16–17 are the remaining Python assignment pages.
+
 ## Python labs and challenges documented
 
 | Lab | Evidence saved |
@@ -26,7 +30,14 @@ This repository records work from the LabEx Python and Bash assignment. Each doc
 | [Parsing JSON Data](python/parsing-json-data/README.md) | Completion captured |
 | [Python vs Bash Basics](python/python-vs-bash-basics/README.md) | Completion captured |
 | [Automated Health Check Script](python/automated-health-check-script/README.md) | Challenge completion captured |
+| [Python Ops Automation](python/python-ops-automation/README.md) | Challenge completion captured |
+
+## Additional challenge on page 15
+
+LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labeled Linux in LabEx, and awarded the **Skill Builder Badge**. The challenge illustrated the importance of disabling external entity resolution in XML parsers and protecting token-signing keys.
+
+[Skill Builder Badge (AI-edited square graphic)](linux/server-side-exploitation-challenge/01-completion-badge-square.png)
 
 ## Repository contents
 
-This repository includes screenshots and verification notes for the twelve Python labs and one challenge listed above. Commands and script names in the lab notes refer to the LabEx workspace.
+This repository includes screenshots and verification notes for the twelve Python labs and two challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
