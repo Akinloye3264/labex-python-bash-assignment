@@ -32,6 +32,7 @@ Python catalog page 15 is complete. Pages 16–17 are the remaining Python assig
 | [Automated Health Check Script](python/automated-health-check-script/README.md) | Challenge completion captured |
 | [Python Ops Automation](python/python-ops-automation/README.md) | Challenge completion captured |
 | [Security Automation Challenge](python/security-automation-challenge/README.md) | Challenge completion captured |
+| [Custom Tool Development Challenge](python/custom-tool-development-challenge/README.md) | Challenge completion captured |
 
 ## Additional challenge on page 15
 
@@ -43,7 +44,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 
 - [Encoding vs. Encryption](cybersecurity/encoding-vs-encryption/README.md) — Completion captured.
 - [Automating Log Analysis](cybersecurity/automating-log-analysis/README.md) — Completion confirmed.
+- [Interacting with Web Apps (Requests)](cybersecurity/interacting-with-web-apps-requests/README.md) — Completion confirmed.
+- [Python Networking Basics](cybersecurity/python-networking-basics/README.md) — Completion confirmed.
 
 ## Repository contents
 
-This repository includes screenshots and verification notes for the twelve Python labs and three challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
+This repository includes screenshots and verification notes for the twelve Python labs and four challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
