@@ -46,6 +46,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Automating Log Analysis](cybersecurity/automating-log-analysis/README.md) — Completion confirmed.
 - [Interacting with Web Apps (Requests)](cybersecurity/interacting-with-web-apps-requests/README.md) — Completion confirmed.
 - [Python Networking Basics](cybersecurity/python-networking-basics/README.md) — Completion confirmed.
+- [Building a Directory Fuzzer](cybersecurity/building-a-directory-fuzzer/README.md) — Completion confirmed.
+- [Building a Port Scanner](cybersecurity/building-a-port-scanner/README.md) — Completion confirmed.
+- [Crafting Packets with Scapy](cybersecurity/crafting-packets-with-scapy/README.md) — Completion confirmed.
 
 ## Repository contents
 
