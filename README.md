@@ -33,6 +33,8 @@ Python catalog page 15 is complete. Pages 16–17 are the remaining Python assig
 | [Python Ops Automation](python/python-ops-automation/README.md) | Challenge completion captured |
 | [Security Automation Challenge](python/security-automation-challenge/README.md) | Challenge completion captured |
 | [Custom Tool Development Challenge](python/custom-tool-development-challenge/README.md) | Challenge completion captured |
+| [Automated Recon Collector](python/automated-recon-collector/README.md) | Challenge completion captured |
+| [Python Log Hunting Utility](python/python-log-hunting-utility/README.md) | Challenge completion captured |
 
 ## Additional challenge on page 15
 
@@ -52,4 +54,4 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 
 ## Repository contents
 
-This repository includes screenshots and verification notes for the twelve Python labs and four challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
+This repository includes screenshots and verification notes for the twelve Python labs and six challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
