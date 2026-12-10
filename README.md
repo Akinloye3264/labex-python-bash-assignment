@@ -1,4 +1,4 @@
-﻿# LabEx Python and Bash Assignment
+# LabEx Python and Bash Assignment
 
 This repository records work from the LabEx Python and Bash assignment. Each documented lab folder contains notes and screenshots.
 
@@ -35,6 +35,8 @@ Python catalog page 15 is complete. Pages 16–17 are the remaining Python assig
 | [Custom Tool Development Challenge](python/custom-tool-development-challenge/README.md) | Challenge completion captured |
 | [Automated Recon Collector](python/automated-recon-collector/README.md) | Challenge completion captured |
 | [Python Log Hunting Utility](python/python-log-hunting-utility/README.md) | Challenge completion captured |
+| [Unified Offensive Toolkit](python/unified-offensive-toolkit/README.md) | Challenge completion captured |
+| [Add a Regression Test for a Protected Endpoint](python/add-a-regression-test-for-a-protected-endpoint/README.md) | Completion confirmed |
 
 ## Additional challenge on page 15
 
@@ -51,7 +53,8 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Building a Directory Fuzzer](cybersecurity/building-a-directory-fuzzer/README.md) — Completion confirmed.
 - [Building a Port Scanner](cybersecurity/building-a-port-scanner/README.md) — Completion confirmed.
 - [Crafting Packets with Scapy](cybersecurity/crafting-packets-with-scapy/README.md) — Completion confirmed.
+- [Add a Second Factor to a Login Script](cybersecurity/add-a-second-factor-to-a-login-script/README.md) — Completion confirmed.
 
 ## Repository contents
 
-This repository includes screenshots and verification notes for the twelve Python labs and six challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
+This repository includes screenshots and verification notes for the labs and challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
