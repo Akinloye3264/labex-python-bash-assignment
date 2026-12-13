@@ -11,7 +11,7 @@ This repository records work from the LabEx Python and Bash assignment. Lab fold
 
 ## Progress
 
-Python catalog page 15 is complete. Pages 16–17 are the remaining Python assignment pages.
+The assigned Python catalog pages 15 through 17 are complete.
 
 ## Python labs and challenges documented
 
@@ -35,6 +35,7 @@ Python catalog page 15 is complete. Pages 16–17 are the remaining Python assig
 | [Custom Tool Development Challenge](python/custom-tool-development-challenge/README.md) | Challenge completion captured |
 | [Automated Recon Collector](python/automated-recon-collector/README.md) | Challenge completion captured |
 | [Python Log Hunting Utility](python/python-log-hunting-utility/README.md) | Challenge completion captured |
+| [Turn Security Requirements into Tests](python/turn-security-requirements-into-tests/README.md) | Completion confirmed |
 | [Unified Offensive Toolkit](python/unified-offensive-toolkit/README.md) | Challenge completion captured |
 | [Add a Regression Test for a Protected Endpoint](python/add-a-regression-test-for-a-protected-endpoint/README.md) | Completion confirmed |
 | [Update a Vulnerable Application Dependency](python/update-a-vulnerable-application-dependency/README.md) | Completion confirmed |
@@ -57,6 +58,11 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Crafting Packets with Scapy](cybersecurity/crafting-packets-with-scapy/README.md) — Completion confirmed.
 - [Add a Second Factor to a Login Script](cybersecurity/add-a-second-factor-to-a-login-script/README.md) — Completion confirmed.
 - [Remove a Debug Logging Regression](cybersecurity/remove-a-debug-logging-regression/README.md) — Completion confirmed.
+- [Investigate and Prevent a Security Regression](cybersecurity/investigate-and-prevent-a-security-regression/README.md) — Completion confirmed.
+
+## SQLite labs
+
+- [Find and Fix Unsafe Database Queries](sqlite/find-and-fix-unsafe-database-queries/README.md) — Completion confirmed.
 
 ## Repository contents
 
