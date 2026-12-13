@@ -1,6 +1,6 @@
 # LabEx Python and Bash Assignment
 
-This repository records work from the LabEx Python and Bash assignment. Each documented lab folder contains notes and screenshots.
+This repository records work from the LabEx Python and Bash assignment. Lab folders contain verification notes and any available screenshots.
 
 ## Assignment scope
 
@@ -37,6 +37,8 @@ Python catalog page 15 is complete. Pages 16–17 are the remaining Python assig
 | [Python Log Hunting Utility](python/python-log-hunting-utility/README.md) | Challenge completion captured |
 | [Unified Offensive Toolkit](python/unified-offensive-toolkit/README.md) | Challenge completion captured |
 | [Add a Regression Test for a Protected Endpoint](python/add-a-regression-test-for-a-protected-endpoint/README.md) | Completion confirmed |
+| [Update a Vulnerable Application Dependency](python/update-a-vulnerable-application-dependency/README.md) | Completion confirmed |
+| [Find and Fix a Vulnerable Dependency](python/find-and-fix-a-vulnerable-dependency/README.md) | Completion confirmed |
 
 ## Additional challenge on page 15
 
@@ -54,6 +56,7 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Building a Port Scanner](cybersecurity/building-a-port-scanner/README.md) — Completion confirmed.
 - [Crafting Packets with Scapy](cybersecurity/crafting-packets-with-scapy/README.md) — Completion confirmed.
 - [Add a Second Factor to a Login Script](cybersecurity/add-a-second-factor-to-a-login-script/README.md) — Completion confirmed.
+- [Remove a Debug Logging Regression](cybersecurity/remove-a-debug-logging-regression/README.md) — Completion confirmed.
 
 ## Repository contents
 
