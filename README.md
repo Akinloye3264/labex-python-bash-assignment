@@ -64,6 +64,19 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 
 - [Find and Fix Unsafe Database Queries](sqlite/find-and-fix-unsafe-database-queries/README.md) — Completion confirmed.
 
+## Shell labs
+
+- [Manage Files and Directories in RHEL](linux/manage-files-and-directories-in-rhel/README.md) · Completed
+- [Linux expect Command with Practical Examples](linux/linux-expect-command/README.md) · Completed
+
+- [How to Customize Neofetch for Your Linux System](linux/customize-neofetch/screenshots) · Completed
+- [How to print the value of a variable in a shell script](linux/print-variable-in-shell-script/screenshots) · Completed
+- [How to create a directory with spaces in the name in Linux](linux/create-directory-with-spaces/screenshots) · Completed
+- [How to list current Shell options with the set command in Linux](linux/list-shell-options-with-set/screenshots) · Completed
+- [How to install the bc command in Linux](linux/install-bc-command/screenshots) · Completed
+- [How to Use Bash if Statements with Multiple Conditions](linux/bash-if-statements-multiple-conditions/screenshots) · Completed
+- [Utilizing Bash Key-Value Arrays in Shell Scripting](linux/bash-key-value-arrays/screenshots) · Completed
+
 ## Repository contents
 
 This repository includes screenshots and verification notes for the labs and challenges listed above. Commands and script names in the lab notes refer to the LabEx workspace.
