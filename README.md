@@ -76,6 +76,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [How to install the bc command in Linux](linux/install-bc-command/screenshots) · Completed
 - [How to Use Bash if Statements with Multiple Conditions](linux/bash-if-statements-multiple-conditions/screenshots) · Completed
 - [Utilizing Bash Key-Value Arrays in Shell Scripting](linux/bash-key-value-arrays/screenshots) · Completed
+- [How to Set Default Values in Bash Scripts](linux/bash-default-values/screenshots) · Completed
+- [How to copy files with specific patterns using wildcards in Linux](linux/copy-files-using-wildcards/screenshots) · Completed
+- [How to Troubleshoot Unbound Variables in Bash Scripts](linux/troubleshoot-unbound-variables/screenshots) · Completed
 
 ## Repository contents
 
