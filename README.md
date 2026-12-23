@@ -79,6 +79,11 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [How to Set Default Values in Bash Scripts](linux/bash-default-values/screenshots) · Completed
 - [How to copy files with specific patterns using wildcards in Linux](linux/copy-files-using-wildcards/screenshots) · Completed
 - [How to Troubleshoot Unbound Variables in Bash Scripts](linux/troubleshoot-unbound-variables/screenshots) · Completed
+- [How to Format Strings in Bash Scripts](linux/format-strings-in-bash-scripts/screenshots) · Completed
+- [How to Remove Matching Elements from a Bash Array](linux/remove-matching-elements-from-bash-array/screenshots) · Completed
+- [How to Print Bash Array Elements One Per Line](linux/print-bash-array-elements-one-per-line/screenshots) · Completed
+- [How to Assign and Reassign Variables in Bash](linux/assign-and-reassign-variables-in-bash/screenshots) · Completed
+- [How to Iterate Over Lines in a File with Bash](linux/iterate-over-lines-in-file-with-bash/screenshots) · Completed
 
 ## Repository contents
 
