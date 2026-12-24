@@ -84,6 +84,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [How to Print Bash Array Elements One Per Line](linux/print-bash-array-elements-one-per-line/screenshots) · Completed
 - [How to Assign and Reassign Variables in Bash](linux/assign-and-reassign-variables-in-bash/screenshots) · Completed
 - [How to Iterate Over Lines in a File with Bash](linux/iterate-over-lines-in-file-with-bash/screenshots) · Completed
+- [Bash getopt](linux/bash-getopt/screenshots) · Completed
+- [Bash Regex Matching](linux/bash-regex-matching/screenshots) · Completed
+- [Bash Function Return Values](linux/bash-function-return-values/screenshots) · Completed
 
 ## Repository contents
 
