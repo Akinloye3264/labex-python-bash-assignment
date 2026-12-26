@@ -87,6 +87,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Bash getopt](linux/bash-getopt/screenshots) · Completed
 - [Bash Regex Matching](linux/bash-regex-matching/screenshots) · Completed
 - [Bash Function Return Values](linux/bash-function-return-values/screenshots) · Completed
+- [Interstellar Cargo Manifest](linux/interstellar-cargo-manifest/screenshots) · Completed
+- [Arithmetic Operations in Shell](linux/arithmetic-operations-in-shell/screenshots) · Completed
+- [Shell Arrays](linux/shell-arrays/screenshots) · Completed
 
 ## Repository contents
 
