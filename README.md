@@ -90,6 +90,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Interstellar Cargo Manifest](linux/interstellar-cargo-manifest/screenshots) · Completed
 - [Arithmetic Operations in Shell](linux/arithmetic-operations-in-shell/screenshots) · Completed
 - [Shell Arrays](linux/shell-arrays/screenshots) · Completed
+- [Passing Arguments to the Script](linux/passing-arguments-to-the-script/screenshots) · Completed
+- [Working with Shell Variables](linux/working-with-shell-variables/screenshots) · Completed
+- [Hello, Bash!](linux/hello-bash/screenshots) · Completed
 
 ## Repository contents
 
