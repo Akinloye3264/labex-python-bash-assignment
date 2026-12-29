@@ -93,6 +93,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Passing Arguments to the Script](linux/passing-arguments-to-the-script/screenshots) · Completed
 - [Working with Shell Variables](linux/working-with-shell-variables/screenshots) · Completed
 - [Hello, Bash!](linux/hello-bash/screenshots) · Completed
+- [Finding the Pirate's Treasure](linux/finding-the-pirates-treasure/screenshots) · Completed
+- [Word Count and Sorting](linux/word-count-and-sorting/screenshots) · Completed
+- [Environment Variables in Linux](linux/environment-variables-in-linux/screenshots) · Completed
 
 ## Repository contents
 
