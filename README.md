@@ -96,6 +96,9 @@ LabEx confirmed completion of the **Server-Side Exploitation Challenge**, labele
 - [Finding the Pirate's Treasure](linux/finding-the-pirates-treasure/screenshots) · Completed
 - [Word Count and Sorting](linux/word-count-and-sorting/screenshots) · Completed
 - [Environment Variables in Linux](linux/environment-variables-in-linux/screenshots) · Completed
+- [Linux Command Building](linux/linux-command-building/screenshots) · Completed
+- [Linux Wildcard Character](linux/linux-wildcard-character/screenshots) · Completed
+- [Linux Text Counting](linux/linux-text-counting/screenshots) · Completed
 
 ## Repository contents
 
